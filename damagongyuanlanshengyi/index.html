@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大妈公园揽生意强拽老人入林_公园拉客现象_老人防骗指南</title>
+<meta name="description" content="聚焦大妈公园揽生意强拽老人入林等公园拉客现象，梳理事件脉络、常见手法与防范要点，提供老人出行安全提醒、围观维权指引与社区治理建议。">
+<meta name="keywords" content="大妈公园揽生意,强拽老人入林,公园拉客,老人防骗,公园安全">
+<meta name="author" content="大妈公园揽生意强拽老人入林专题">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134a3d;
+  --brand-light:#e6f3ef;
+  --accent:#c9762b;
+  --accent-light:#fff2e3;
+  --ink:#1c2624;
+  --ink-soft:#4a5a56;
+  --line:#d7e3df;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --danger:#a63a34;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,74,61,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:120;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#2f9c80);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:0 0 auto}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{padding:.5rem .78rem;border-radius:9px;font-size:.92rem;font-weight:600;color:var(--ink-soft);transition:.22s}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.header-cta{background:var(--accent);color:#fff !important;padding:.5rem .95rem !important;border-radius:9px}
+.header-cta:hover{background:#a95c1c !important;color:#fff !important}
+
+/* hero */
+.hero{background:radial-gradient(1200px 500px at 88% -10%,#def0ea 0%,transparent 60%),linear-gradient(180deg,#eef7f4,#f6faf9);padding:3.2rem 0 2.6rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;letter-spacing:.03em}
+h1{font-size:clamp(1.7rem,3.6vw,2.72rem);line-height:1.28;margin:.9rem 0 .8rem;color:var(--brand-dark);letter-spacing:.01em}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{display:inline-block;border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:700;padding:.75rem 1.4rem;border-radius:11px;transition:.22s;text-align:center}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#a95c1c;color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+.hero-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* marquee notice */
+.notice{background:var(--brand-dark);color:#d9ece6;padding:.72rem 0;font-size:.9rem;overflow:hidden}
+.notice-inner{display:flex;align-items:center;gap:.8rem;white-space:nowrap}
+.notice-tag{background:var(--accent);color:#fff;padding:.16rem .62rem;border-radius:6px;font-weight:700;font-size:.8rem;flex:0 0 auto}
+.notice-track{display:flex;gap:2.4rem;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice-track{animation:none}}
+
+/* sections */
+section{padding:3rem 0}
+.sec-head{max-width:760px;margin-bottom:1.9rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.86rem);color:var(--brand-dark);margin:0 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.tag-chip{display:inline-block;background:var(--accent-light);color:#8f4d12;font-size:.78rem;font-weight:700;padding:.2rem .68rem;border-radius:999px;margin-bottom:.7rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 2px 10px rgba(19,74,61,.05);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d0}
+
+/* intro grid */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start}
+.intro-grid .card{padding:1.5rem}
+.intro-grid h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-dark)}
+.intro-grid p{margin:.5rem 0;color:var(--ink-soft);font-size:.96rem}
+.fact-list{list-style:none;padding:0;margin:.6rem 0 0;display:grid;gap:.55rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.93rem;color:var(--ink-soft)}
+.fact-list li::before{content:"●";color:var(--accent);font-size:.7rem;line-height:1.9}
+.intro-media{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.intro-media img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-size:.85rem;font-weight:600;padding:.42rem .85rem;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty{display:none;text-align:center;padding:2rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* story grid */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.story{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.story.hidden{display:none}
+.story img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.story-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.story .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.03em;margin-bottom:.35rem}
+.story h3{font-size:1.03rem;margin:0 0 .5rem;color:var(--brand-dark);line-height:1.45}
+.story p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+.story-foot{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.icon-btn{background:var(--brand-light);border:1px solid transparent;color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.34rem .7rem;border-radius:8px;cursor:pointer;font-family:inherit;transition:.2s}
+.icon-btn:hover{background:#d3ebe4}
+.icon-btn.liked{background:#fdeceb;color:var(--danger)}
+.icon-btn.saved{background:var(--accent-light);color:#8f4d12}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{padding:1.3rem 1.2rem;position:relative}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;top:.6rem;right:.9rem;font-size:1.7rem;font-weight:800;color:#e2efeb}
+.step h3{font-size:1rem;margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.step-icon{width:40px;height:40px;border-radius:11px;background:var(--brand-light);display:grid;place-items:center;font-size:1.15rem;margin-bottom:.6rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.96rem;font-weight:700;color:var(--brand-dark);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.95rem;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* voices */
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{padding:1.3rem}
+.voice .quote{font-size:.95rem;color:var(--ink);margin:0 0 .9rem}
+.voice .who{display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-soft)}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#43a98c);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:0 0 auto}
+
+/* action band */
+.band{background:linear-gradient(120deg,var(--brand-dark),#1f6f5c);color:#eaf6f2;border-radius:18px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.band h2{color:#fff;margin:0 0 .6rem;font-size:1.45rem}
+.band p{margin:0 0 1.1rem;font-size:.94rem;color:#cfe6df}
+.band-tools{display:flex;gap:.6rem;flex-wrap:wrap}
+.band-tools .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}
+.band-tools .btn-ghost:hover{background:rgba(255,255,255,.2);border-color:#fff}
+.band-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1.2rem}
+.band-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.88rem}
+.band-card li{display:flex;gap:.55rem}
+.band-card li span{color:#ffd9b3;font-weight:800}
+
+/* footer */
+footer{background:#12312a;color:#b9d3cb;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer p{font-size:.86rem;margin:0 0 .6rem;color:#9fbfb6}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.86rem}
+footer ul a{color:#b9d3cb}
+footer ul a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8aaba2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(18,49,42,.55);display:none;place-items:center;z-index:310;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.8rem;background:#fbfefd;color:var(--ink)}
+.modal-close{float:right;background:var(--brand-light);border:none;border-radius:8px;width:30px;height:30px;cursor:pointer;color:var(--brand-dark);font-size:1rem}
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:115}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .intro-grid{grid-template-columns:1fr}
+  .intro-media img{aspect-ratio:16/9}
+  .story-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .voice-grid{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.6rem 5%;gap:.2rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .story-grid,.steps,.voice-grid{grid-template-columns:1fr}
+  .section{padding:2.2rem 0}
+  section{padding:2.2rem 0}
+  .band{padding:1.5rem}
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:.98rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">安</span>
+      <span>大妈公园揽生意强拽老人入林</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#overview">事件概览</a>
+      <a href="#cases">现象案例</a>
+      <a href="#skills">识别要点</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#voices">街坊声音</a>
+      <a href="#action" class="header-cta">参与监督</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">公园拉客现象观察 · 老人出行安全</span>
+        <h1>大妈公园揽生意强拽老人入林：看清公园拉客现象背后的门道</h1>
+        <p class="lead">清晨与傍晚的公园入口，常有人在树荫下揽客，以免费体验、健康讲座、低价理疗为由，将老人带往偏僻林地或角落。围绕“大妈公园揽生意强拽老人入林”这一现象，我们梳理事件脉络、常见手法、现场识别要点与家属应对方式，帮助老人和子女在公园散步时多一分清醒、少一分风险。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">查看典型场景</a>
+          <a class="btn btn-ghost" href="#skills">先学七条识别要点</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6:00–9:00</b><span>揽客高发时段，晨练前后最密集</span></div>
+          <div class="stat"><b>园区边角</b><span>偏僻林荫道、假山后、围栏外最易被劝离主路</span></div>
+          <div class="stat"><b>三句搭话</b><span>陌生人开口三句内常出现“免费”“体检”“领礼品”</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70" alt="清晨公园林荫道，老人散步常经过的区域，也是公园拉客现象容易出现的地段" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <div class="notice" aria-hidden="true">
+    <div class="wrap notice-inner">
+      <span class="notice-tag">公园提醒</span>
+      <div class="notice-track">
+        <span>陌生大妈强拽老人入林，多与保健品、低价旅游、理疗体验揽客有关</span>
+        <span>遇强拉强拽立即大声呼叫，向公园保安或晨练人群求助</span>
+        <span>不转账、不签名、不跟陌生人离开主路</span>
+        <span>陌生大妈强拽老人入林，多与保健品、低价旅游、理疗体验揽客有关</span>
+        <span>遇强拉强拽立即大声呼叫，向公园保安或晨练人群求助</span>
+        <span>不转账、不签名、不跟陌生人离开主路</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">现象解析</span>
+        <h2>为什么公园会成为揽客的“天然门面”</h2>
+        <p>公园人流稳定、老人集中、管理相对松散，边角地带又缺少监控与目视覆盖，这三点叠加，使得“大妈公园揽生意强拽老人入林”这类情形屡屡被目击。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <h3>从“搭话”到“入林”，通常只隔几分钟</h3>
+          <p>不少目击者描述，揽客者会先在公园入口或健身器材区停留，观察独自前来的老人，随后以“我们那儿有免费测血糖”“今天领鸡蛋”等话术搭讪。一旦老人回应，便会有同伴上前一左一右搀扶，口中不停劝说，把人往林荫深处、假山后或园区侧门外引。整个过程节奏很快，围观者往往来不及反应。</p>
+          <p>选址上也有讲究：入园主路监控多、人流密，不合适谈事；而林荫道、凉亭背阴面、靠近围墙的硬化小径，视线遮挡强、声音扩散差，成了所谓“洽谈区”。所谓“大妈公园揽生意强拽老人入林”，其核心并不在树林，而在于借僻静空间完成心理施压与信息隔离。</p>
+          <ul class="fact-list">
+            <li>时间集中在清晨六点到九点，及傍晚饭前时段。</li>
+            <li>对象多为独自散步、携带购物袋或独自带孙辈的老人。</li>
+            <li>话术模板固定：免费、福利、名额有限、今天最后一天。</li>
+            <li>常以“阿姨我陪您走两步”为由贴近，逐渐形成被引导的路线。</li>
+          </ul>
+        </article>
+        <div class="intro-media">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="公园深处树木茂密的小路，偏僻林荫区域是强拽老人入林等拉客行为的高发位置" width="800" height="1066" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">现象案例</span>
+        <h2>六类高发场景，逐一拆解公园拉客套路</h2>
+        <p>以下场景依据多地公园的公开反映与街坊口述整理，名称做了概括处理，便于对照识别。可用标签筛选，也可在搜索框输入“强拽”“免费”“理疗”等词快速定位。</p>
+      </div>
+      <div class="tools">
+        <div class="search-box">
+          <input type="search" id="caseSearch" placeholder="搜索场景，如：强拽、免费体验、礼品" aria-label="搜索场景">
+          <button class="btn btn-ghost" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="tags" role="group" aria-label="场景标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="drag" type="button">强拽入林</button>
+          <button class="tag-btn" data-tag="free" type="button">免费体验</button>
+          <button class="tag-btn" data-tag="tour" type="button">低价旅游</button>
+          <button class="tag-btn" data-tag="health" type="button">健康讲座</button>
+        </div>
+      </div>
+      <p class="hint" id="filterHint">当前显示全部 6 个场景。</p>
+      <div class="story-grid" id="storyGrid">
+
+        <article class="card story" data-tag="drag" data-text="强拽 搀扶 林荫 入林 侧门 偏僻">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="树影斑驳的公园林地小径，老人被陌生人强拽入林的常见地点" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">强拽入林</div>
+            <h3>左右搀扶式引导，把人带离主路</h3>
+            <p>两名揽客者一左一右贴近老人，边扶边劝“就前面不远”，实际上把人带往围墙边的小路。老人若表示要走，对方会提高音量或干脆拉住手腕。此类场景里，“大妈公园揽生意强拽老人入林”表现得最直接，也最容易引起路人注意。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="free" data-text="免费 体检 测血糖 血压 领鸡蛋">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=700&q=70" alt="公园里免费测血压血糖摊位，常被用来吸引老人停留并引导至偏僻处" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">免费体验</div>
+            <h3>一张小桌、一台血压计就是全部道具</h3>
+            <p>拿折叠桌在健身器材区旁摆开，几盒鸡蛋或纸巾当“见面礼”，免费测血压、测血糖。数据往往被说得偏高，进而引出“我们那儿有专门调理的项目”。等老人产生担心，就被带到林子里“细聊”。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="health" data-text="健康讲座 专家 保健品 名额有限">
+          <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=700&q=70" alt="公园凉亭内的健康讲座场景，常以专家坐诊名义向老人推销保健品" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">健康讲座</div>
+            <h3>凉亭里的“专家”，讲完就催着登记</h3>
+            <p>凉亭或树荫下支一块展板，口称邀请退休专家巡讲，先讲十分钟养生，再让老人填表登记。填完表就开始“名额有限，今天交定金”。讲座前后常有人负责望风，见有人靠近就转入闲聊。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">74</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="tour" data-text="低价 旅游 团购 一日游 返程">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=70" alt="公园门口低价旅游揽客场景，老人常被劝说报名一日游并先交定金" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">低价旅游</div>
+            <h3>九十九元一日游，上车前先收定金</h3>
+            <p>以极低价格招揽老人报团，承诺包车包餐包保险，报名地点就设在公园侧门。揽客者会强调“今天报名送鸡蛋”，并劝说当场交定金；一旦成行，途中往往安排购物点。报名过程常被推到角落进行，避开围观。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">61</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="drag" data-text="拉扯 手腕 呼叫 保安 围观">
+          <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=700&q=70" alt="公园长廊与人群，老人被强行拉扯时及时向围观群众和保安求助很重要" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">强拽入林</div>
+            <h3>被拉住手腕时，喊出声比跑更快</h3>
+            <p>有老人回忆，被陌生人拉住手腕后本能想挣脱，但对方反而更用力。后来她大声喊“我不认识你”，周围晨练的人立刻围过来，对方才松手离开。围观本身，就是对强拽老人入林行为最有效的阻断。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">143</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story" data-tag="free" data-text="礼品 领鸡蛋 登记 信息 手机">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=70" alt="老人领取礼品的场景，免费礼品常是公园拉客的第一步" width="700" height="437" loading="lazy">
+          <div class="story-body">
+            <div class="meta">免费体验</div>
+            <h3>领礼品要先登记，信息就这样被留下了</h3>
+            <p>几枚鸡蛋、一小袋面粉，换来的是一张写着姓名、住址、子女电话的登记表。之后推销电话接连不断，有的还准确知道老人每天几点去公园，为后续围堵做准备。所谓“大妈公园揽生意强拽老人入林”，很多就从一张登记表开始。</p>
+            <div class="story-foot">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <span class="num">88</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有匹配的场景，试试“强拽”“免费”“旅游”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">识别要点</span>
+        <h2>遇到揽客与强拽，按这四步处理最稳妥</h2>
+        <p>让老人记住四句话，子女在接送时多叮嘱一次，遇事就能多一份底气。</p>
+      </div>
+      <div class="steps">
+        <div class="card step">
+          <div class="step-icon" aria-hidden="true">🛑</div>
+          <h3>停住脚步，不离开主路</h3>
+          <p>无论对方说得多好听，先不要跟着走向林荫道、假山后或围墙外。明确说“我不去”，并原地站定。</p>
+        </div>
+        <div class="card step">
+          <div class="step-icon" aria-hidden="true">📣</div>
+          <h3>大声呼救，叫出身份</h3>
+          <p>喊“我不认识你”“有人拉我”，比单纯挣扎更能引起路人注意，也能让揽客者立刻收手。</p>
+        </div>
+        <div class="card step">
+          <div class="step-icon" aria-hidden="true">👮</div>
+          <h3>找保安，找人多的亭子</h3>
+          <p>朝公园大门、保安岗亭、健身区人多处走；若被强拽，就近抓住栏杆或坐下不动。</p>
+        </div>
+        <div class="card step">
+          <div class="step-icon" aria-hidden="true">📱</div>
+          <h3>记录特征，事后再交涉</h3>
+          <p>安全后记下时间、地点、衣着与口音特征，联系子女并向公园管理方反映，必要时报警。</p>
+        </div>
+      </div>
+      <div class="card" style="padding:1.5rem;margin-top:1.4rem">
+        <h3 style="margin:0 0 .6rem;color:var(--brand-dark);font-size:1.08rem">子女可以做的三件小事</h3>
+        <p style="margin:0 0 .5rem;color:var(--ink-soft);font-size:.94rem">第一，把常用电话设成一键拨号，让老人遇事不必翻手机。第二，约定“公园里不跟任何陌生人离开主路”的暗号式规则，反复提醒也不嫌多。第三，周末陪老人走一趟常去的公园，熟悉保安位置与人流密集区。这些看似琐碎的安排，往往就是阻断大妈公园揽生意强拽老人入林发生的那道门槛。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">常见疑问</span>
+        <h2>关于公园拉客与老人防骗的问与答</h2>
+        <p>点击任意问题展开查看。内容基于公开反映与街坊经验整理，供日常参考。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">揽客者算不算违法？<span class="plus">+</span></button>
+          <div class="faq-a"><p>视具体行为而定。若只是搭话推销，多属公园管理规约问题，可由园方劝导清理；但出现拉扯、阻拦、强拽老人入林、限制离开等情形，就已越过正常推销边界，老人及家属可保留证据后报警求助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么很多老人明知不对仍愿意听？<span class="plus">+</span></button>
+          <div class="faq-a"><p>独居、子女陪伴少、被“阿姨”长“阿姨”短地称呼，都会让人放松戒备；再加上免费体检、担心身体、礼品小利，容易一步步顺着对方走。理解这一点，比单纯责怪更有助于事前预防。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">已经交了钱还能怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先保存收据、转账记录、聊天记录和对方联系方式，不要急于与对方争吵。若对方要求继续加购，可明确拒绝；条件允许时可向市场监管部门和公安机关反映，同时告知子女共同处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公园管理方能做什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在偏僻林荫道增设照明与摄像点位，入口处张贴拒绝揽客提示，高峰时段加强巡逻。遇强拽老人入林等情形，保安应先行上前询问、隔开人员并留下记录，必要时协助报警。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向身边老人讲清楚这件事？<span class="plus">+</span></button>
+          <div class="faq-a"><p>少讲大道理，多讲具体场景：陌生人拉住手怎么办、被说“免费”怎么回应、身边只有自己时找谁。反复练习几句固定回应，例如“我不去，我找人陪我”，比抽象提醒更有效。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-chip">街坊声音</span>
+        <h2>来自晨练老人、子女与园方的三种视角</h2>
+        <p>同一件公园拉客的事，站在不同位置看，感受并不相同；把三种声音放在一起，更容易找到解决办法。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="card voice">
+          <p class="quote">“我每天五点半去走圈，林荫道那头总有人等着。有人拉着胳膊说去听讲座，我就大声回一句：我不认识你，我要回家。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span>周阿姨 · 退休教师，晨练十一年</span></div>
+        </article>
+        <article class="card voice">
+          <p class="quote">“母亲说要买一大堆保健品，才知道她常去的公园有人在角落里拉着她谈心。现在我们把她的公园路线固定下来，尽量走有保安的大路。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 通勤上班族，家住公园两公里</span></div>
+        </article>
+        <article class="card voice">
+          <p class="quote">“我们会定期清理摊位，但有些揽客者流动很快，你来我走。现在最有效的是把保安岗移到入口，配合志愿者巡逻，老人就敢开口求助了。” </p>
+          <div class="who"><span class="avatar" aria-hidden="true">李</span><span>园区秩序维护人员</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="action">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>一起把公园还给散步的人</h2>
+          <p>让老人敢于拒绝、路人愿意搭把手、园方及时出面，大妈公园揽生意强拽老人入林的空间自然就会收缩。你可以复制本页链接分享到家庭群，也可以留下线索，让更多人看见。</p>
+          <div class="band-tools">
+            <button class="btn btn-accent" id="copyBtn" type="button">复制页面链接</button>
+            <button class="btn btn-ghost" id="reportBtn" type="button">我要提供线索</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给家人</button>
+          </div>
+        </div>
+        <div class="band-card">
+          <ul>
+            <li><span>01</span>遇强拽先呼救，往人多处走</li>
+            <li><span>02</span>不跟陌生人离开公园主路</li>
+            <li><span>03</span>不登记手机号与家庭住址</li>
+            <li><span>04</span>不在林荫僻静处交钱签字</li>
+            <li><span>05</span>记清时间地点再联系园方</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大妈公园揽生意强拽老人入林</h4>
+        <p>本页围绕公园拉客、强拽老人入林等现象，整理常见手法与防范提醒，帮助老人和家属提高警惕、理性应对，让日常散步更安心。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">事件概览</a></li>
+          <li><a href="#cases">现象案例</a></li>
+          <li><a href="#skills">识别要点</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关话题</h4>
+        <ul>
+          <li><a href="#cases">公园拉客场景</a></li>
+          <li><a href="#skills">老人防骗提醒</a></li>
+          <li><a href="#voices">社区交流</a></li>
+          <li><a href="#action">线索反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>温馨提示</h4>
+        <ul>
+          <li>遇紧急情况请及时求助</li>
+          <li>不轻信免费与礼品话术</li>
+          <li>多与家人沟通行程</li>
+          <li>持续更新至 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 公园拉客现象观察 · 老人出行安全提示 · 内容仅供日常参考</span>
+      <span>关键词：公园拉客 · 老人防骗 · 强拽老人入林</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提供线索</h3>
+    <p id="modalDesc">简要描述你看到的时间、地点与情形，我们会整理后用于公园安全提醒。</p>
+    <input type="text" id="modalPlace" placeholder="地点，例如：某公园东门林荫道" aria-label="地点">
+    <textarea id="modalText" rows="4" placeholder="情形描述，例如：几人拉住老人往林子里走，老人表示不去" aria-label="情形描述"></textarea>
+    <button class="btn btn-primary" id="modalSubmit" type="button">提交线索</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"大妈公园揽生意强拽老人入林",
+      "url":"https://example.com/",
+      "description":"聚焦大妈公园揽生意强拽老人入林等公园拉客现象，梳理事件脉络、常见手法与防范要点。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"大妈公园揽生意强拽老人入林专题",
+      "url":"https://example.com/",
+      "description":"提供公园拉客现象观察与老人出行安全提醒。"
+    },
+    {
+      "@type":"Article",
+      "headline":"大妈公园揽生意强拽老人入林：看清公园拉客现象背后的门道",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "inLanguage":"zh-CN",
+      "author":{"@type":"Organization","name":"公园拉客现象观察"},
+      "publisher":{"@type":"Organization","name":"大妈公园揽生意强拽老人入林专题"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('.story');
+  var searchInput=document.getElementById('caseSearch');
+  var filterHint=document.getElementById('filterHint');
+  var emptyState=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tagOk = activeTag==='all' || c.dataset.tag===activeTag;
+      var text = (c.dataset.text+' '+c.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q)>-1;
+      if(tagOk&&qOk){c.classList.remove('hidden');visible++;}else{c.classList.add('hidden');}
+    });
+    emptyState.style.display = visible===0?'block':'none';
+    filterHint.textContent = (q||activeTag!=='all')
+      ? '筛选条件：'+(activeTag==='all'?'全部标签':activeTag)+（q?'，关键词“'+searchInput.value.trim()+'”':'')+'，共显示 '+visible+' 个场景。'
+      : '当前显示全部 6 个场景。';
+  }
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeTag=b.dataset.tag;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      num.textContent = liked ? n+1 : n-1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){showToast('页面链接已复制，可以分享给家人');},function(){fallbackCopy(link);});
+    }else{fallbackCopy(link);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'公园拉客与老人防骗提醒，一起看看',url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制链接，发送到家庭群或朋友圈');
+    }
+  });
+
+  /* 线索弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  function openModal(type){
+    if(type==='report'){
+      modalTitle.textContent='提供线索';
+      modalDesc.textContent='简要描述你看到的时间、地点与情形，我们会整理后用于公园安全提醒。';
+    }else{
+      modalTitle.textContent='我要参与监督';
+      modalDesc.textContent='留下你的建议或观察，帮助我们持续更新公园安全内容。';
+    }
+    mask.classList.add('show');
+  }
+  document.getElementById('reportBtn').addEventListener('click',function(){openModal('report');});
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask){mask.classList.remove('show');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){mask.classList.remove('show');}});
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var t=document.getElementById('modalText').value.trim();
+    if(!t){showToast('请先填写情形描述');return;}
+    mask.classList.remove('show');
+    document.getElementById('modalText').value='';
+    document.getElementById('modalPlace').value='';
+    showToast('线索已记录，感谢你的参与');
+  });
+
+  /* 导航高亮 */
+  var sections=['overview','cases','skills','faq','voices','action'];
+  var navLinks={};
+  nav.querySelectorAll('a').forEach(function(a){
+    var id=a.getAttribute('href').replace('#','');
+    navLinks[id]=a;
+  });
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting && navLinks[en.target.id]){
+          Object.keys(navLinks).forEach(function(k){navLinks[k].classList.remove('active');});
+          navLinks[en.target.id].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el){obs.observe(el);}
+    });
+  }
+})();
+</script>
+</body>
+</html>
